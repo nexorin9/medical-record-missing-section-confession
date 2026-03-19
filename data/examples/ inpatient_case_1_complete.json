@@ -1,0 +1,259 @@
+{
+  "patientInfo": {
+    "id": "INP001",
+    "name": "王强",
+    "gender": "男",
+    "age": 55,
+    "birthday": "1971-11-03",
+    "occupation": "司机",
+    "contact": "137****3456"
+  },
+  "visitInfo": {
+    "visitId": "VINP001",
+    "visitType": "住院",
+    "admissionDate": "2026-03-15",
+    "dischargeDate": "2026-03-25",
+    "department": "心血管内科",
+    "doctor": "赵医生",
+    "nursingUnit": "心内监护病房",
+    "bedNo": "心监12床"
+  },
+  "medicalRecord": {
+    "chief_complaint": "胸痛伴胸闷5小时",
+    "present_illness": "患者5小时前无明显诱因出现胸骨后闷痛，呈压榨性，伴胸闷、大汗淋漓，无放射痛，含服硝酸甘油不能缓解。急诊接送至我院。",
+    "past_history": {
+      "pastIllness": ["高血压病史10年", "2型糖尿病病史8年"],
+      "surgeries": ["2018年胆囊切除术"],
+      "traumas": ["2000年车祸脾切除"],
+      "transfusions": "有",
+      "allergies": "磺胺类药物过敏"
+    },
+    "family_history": {
+      "father": "冠心病、脑卒中",
+      "mother": "高血压、糖尿病",
+      "siblings": "1兄冠心病"
+    },
+    "personal_history": {
+      "smoking": "吸烟30年，每日20支，未戒",
+      "alcohol": "饮酒20年，每日白酒100ml",
+      "diet": "高盐高脂饮食",
+      "exercise": "很少运动"
+    },
+    "admission_diagnosis": "急性前壁心肌梗死",
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 37.2,
+        "pulse": 98,
+        "respiration": 22,
+        "bloodPressure": {
+          "systolic": 160,
+          "diastolic": 95
+        },
+        "spo2": 94
+      },
+      "generalStatus": "痛苦病容，皮肤湿冷",
+      "heart": "心界向左下扩大，心率98次/分，律齐，心音低钝，IV/VI级收缩期杂音"
+    },
+    "auxiliary_examination": {
+      "admissionTests": [
+        {
+          "name": "心电图",
+          "result": "V1-V4导联ST段弓背向上抬高0.2-0.4mV，T波倒置",
+          "date": "2026-03-15"
+        },
+        {
+          "name": "心肌酶谱",
+          "result": "CK 680U/L, CK-MB 85U/L, cTnI 3.5ng/ml",
+          "date": "2026-03-15"
+        },
+        {
+          "name": "血常规",
+          "result": "WBC 12.5x10^9/L, N% 85%",
+          "date": "2026-03-15"
+        },
+        {
+          "name": "血脂",
+          "result": "TC 6.2mmol/L, LDL 4.1mmol/L",
+          "date": "2026-03-15"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "冠脉造影+PCI",
+          "result": "右冠状动脉完全闭塞，植入支架1枚",
+          "date": "2026-03-15",
+          "performer": "心导管室"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "急性前壁心肌梗死",
+        "icd10": "I21.001",
+        "certainty": "成立",
+        "evidence": "典型症状、心电图及心肌酶谱改变，冠脉造影证实"
+      },
+      "secondaryDiagnosis": [
+        {
+          "name": "高血压病3级很高危",
+          "icd10": "I10.9",
+          "certainty": "成立"
+        },
+        {
+          "name": "2型糖尿病",
+          "icd10": "E11.9",
+          "certainty": "成立"
+        },
+        {
+          "name": "高脂血症",
+          "icd10": "E78.500",
+          "certainty": "成立"
+        }
+      ]
+    },
+    "treatment_plan": {
+      "admissionOrders": [
+        "心电监护",
+        "吸氧4L/min",
+        "绝对卧床休息",
+        "流质饮食"
+      ],
+      "medications": [
+        {
+          "name": "阿司匹林肠溶片",
+          "dose": "300mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "替格瑞洛片",
+          "dose": "90mg",
+          "frequency": "每日2次",
+          "route": "口服",
+          "duration": "至少12个月"
+        },
+        {
+          "name": "阿托伐他汀",
+          "dose": "40mg",
+          "frequency": "每晚1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "美托洛尔缓释片",
+          "dose": "47.5mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "呋塞米",
+          "dose": "20mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "按需"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "冠脉造影及PCI术",
+          "date": "2026-03-15",
+          "indication": "急性心肌梗死",
+          "notes": "已行右冠支架植入"
+        }
+      ],
+      "lifestyleAdvice": [
+        "戒烟戒酒",
+        "低盐低脂饮食",
+        "规律运动",
+        "/Cardiac rehabilitation"
+      ]
+    },
+    "course_of_illness": [
+      {
+        "date": "2026-03-15",
+        "content": "入院后急诊行冠脉造影+PCI，术中见右冠完全闭塞，植入支架1枚。术后胸痛缓解。"
+      },
+      {
+        "date": "2026-03-17",
+        "content": "病情平稳，可床边活动。继续观察。"
+      },
+      {
+        "date": "2026-03-20",
+        "content": "患者一般情况好，无胸痛发作，准备出院。"
+      },
+      {
+        "date": "2026-03-25",
+        "content": "今日出院，办理出院手续。"
+      }
+    ],
+    "nursing_record": [
+      {
+        "date": "2026-03-15",
+        "content": "入院评估：痛苦病容，血压160/95mmHg。心电监护示窦性心律98次/分。遵医嘱绝对卧床休息，流质饮食。"
+      },
+      {
+        "date": "2026-03-16",
+        "content": "患者诉胸闷减轻，生命体征平稳。指导床上活动四肢。"
+      },
+      {
+        "date": "2026-03-18",
+        "content": "患者可下床活动，无不适。correctly用药指导。"
+      }
+    ],
+    "medication_history": {
+      "currentMedications": [
+        "氨氯地平5mg qd",
+        "二甲双胍0.5g bid"
+      ],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [
+        {
+          "name": "磺胺类药物",
+          "reaction": "皮疹、休克"
+        }
+      ],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "已签署多种知情同意书",
+      "specialProcedures": [
+        {
+          "name": "冠脉造影及PCI术",
+          "consented": true,
+          "date": "2026-03-15"
+        },
+        {
+          "name": "心电监护",
+          "consented": true,
+          "date": "2026-03-15"
+        }
+      ]
+    },
+    "discharge_summary": {
+      "admissionDiagnosis": "急性前壁心肌梗死",
+      "dischargeDiagnosis": "急性前壁心肌梗死",
+      "treatment": "急诊PCI术后，病情稳定",
+      "dischargeCondition": "病情稳定，无胸痛发作",
+      "dischargeMedications": [
+        "阿司匹林肠溶片100mg qd",
+        "替格瑞洛片90mg bid",
+        "阿托伐他汀20mg qn",
+        "美托洛尔缓释片47.5mg qd",
+        "氨氯地平5mg qd",
+        "二甲双胍0.5g bid"
+      ],
+      "followUp": "1周后心内科门诊复查，1月后心脏康复评估"
+    }
+  },
+  "meta": {
+    "recordType": "住院电子病历",
+    "recordDate": "2026-03-25",
+    "status": "完整病历",
+    "version": "1.0"
+  }
+}

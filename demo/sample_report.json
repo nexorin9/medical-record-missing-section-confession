@@ -1,0 +1,249 @@
+
+⚠️  警告：LLM_API_KEY 未设置
+   • 将使用 mock 模式，无法调用真实 LLM API
+
+[2026/3/20 03:58:51] [32mINFO[0m - 正在处理文件: data/sample_patient.json
+
+{
+  "reportType": "MissingSectionsReport",
+  "reportVersion": "1.0",
+  "generatedAt": "2026-03-19T19:58:52.015Z",
+  "patientInfo": {
+    "id": "PAT20260320001",
+    "name": "张伟",
+    "age": 45,
+    "gender": "男"
+  },
+  "visitInfo": {
+    "id": "VIS20260320001",
+    "type": "门诊",
+    "date": "2026-03-20",
+    "department": "心血管内科",
+    "doctor": "李医生"
+  },
+  "summary": {
+    "totalMissing": 11,
+    "highPriorityCount": 6,
+    "mediumPriorityCount": 5,
+    "lowPriorityCount": 0,
+    "parsedAt": "2026-03-19T19:58:52.015Z"
+  },
+  "missingFields": [
+    {
+      "fieldId": "surgery_record",
+      "fieldName": "手术记录",
+      "requiredLevel": "high",
+      "clinicalImportance": "手术记录是手术质量管理和医疗安全的重要依据",
+      "missingReason": "未及时书写或遗漏关键手术信息",
+      "missingReasonReasoning": "手术记录未及时书写",
+      "suggestion": "必须补全：请根据临床需要补充相关字段",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名手术记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。"
+    },
+    {
+      "fieldId": "discharge_summary",
+      "fieldName": "出院记录",
+      "requiredLevel": "high",
+      "clinicalImportance": "出院记录是患者后续诊疗和随访的重要依据",
+      "missingReason": "出院记录不完整或遗漏出院医嘱",
+      "missingReasonReasoning": "出院记录未完整书写",
+      "suggestion": "必须补全：请根据临床需要补充相关字段",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名出院记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "similarCaseReference": [
+        {
+          "fieldName": "出院记录",
+          "referenceContent": "{\n  \"admissionDiagnosis\": \"急性前壁心肌梗死\",\n  \"dischargeDiagnosis\": \"急性前壁心肌梗死\",\n  \"treatment\": \"急诊PCI术后，病情稳定\",\n  \"dischargeCondition\": \"病情稳定，无胸痛发作\",\n  \"dischargeMedications\": [\n    \"阿司匹林肠溶片100mg qd\",\n    \"替...",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "consent_forms",
+      "fieldName": "知情同意书",
+      "requiredLevel": "high",
+      "clinicalImportance": "知情同意书是医疗行为合法性的法律保障",
+      "missingReason": "冠脉造影同意书未签署，存在医疗法律风险",
+      "missingReasonReasoning": "相关同意书尚未签署",
+      "suggestion": "必须补全：请确保重要医疗行为前完成知情同意",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名知情同意书记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "missingSubFields": [
+        "angiographyConsent"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "知情同意书",
+          "referenceContent": "{\n  \"informedConsent\": \"已签署多种知情同意书\",\n  \"specialProcedures\": [\n    {\n      \"name\": \"冠脉造影及PCI术\",\n      \"consented\": true,\n      \"date\": \"2026-03-15\"\n    },\n    {\n      \"name\": \"心电监护\",\n      \"consented\":...",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "allergy_history",
+      "fieldName": "过敏史",
+      "requiredLevel": "high",
+      "clinicalImportance": "过敏史直接关系到患者用药安全，是医疗安全的红线",
+      "missingReason": "仅记录药物过敏，遗漏其他过敏原",
+      "missingReasonReasoning": "患者不了解或遗忘过敏史",
+      "suggestion": "必须补全：请详细询问并记录所有过敏史",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名过敏史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "missingSubFields": [
+        "foodAllergies",
+        "environmentalAllergies"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "过敏史",
+          "referenceContent": "{\n  \"drugAllergies\": [\n    {\n      \"name\": \"磺胺类药物\",\n      \"reaction\": \"皮疹、休克\"\n    }\n  ],\n  \"foodAllergies\": [],\n  \"environmentalAllergies\": []\n}",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "present_illness",
+      "fieldName": "现病史",
+      "requiredLevel": "high",
+      "clinicalImportance": "现病史是疾病诊断的核心依据，直接影响诊断和治疗方案制定",
+      "missingReason": "未详细记录 nitroglycerin 的具体反应，影响心绞痛诊断",
+      "missingReasonReasoning": "可能因问诊不充分或记录遗漏",
+      "suggestion": "必须补全：请详细记录发病情况、症状特点、诊治经过",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是现病史，描述病情发展的完整故事。缺少我，诊断会失去依据。请按时间顺序记录症状变化、诊疗经过及效果。",
+      "missingSubFields": [
+        "treatmentResponse"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "现病史",
+          "referenceContent": "患者5小时前无明显诱因出现胸骨后闷痛，呈压榨性，伴胸闷、大汗淋漓，无放射痛，含服硝酸甘油不能缓解。急诊接送至我院。",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "past_history",
+      "fieldName": "既往史",
+      "requiredLevel": "high",
+      "clinicalImportance": "既往史对诊断当前疾病、评估手术风险、选择治疗方案具有重要参考价值",
+      "missingReason": "遗漏手术和外伤史，影响全面健康评估",
+      "missingReasonReasoning": "可能因问诊不充分或记录遗漏",
+      "suggestion": "必须补全：请询问并记录既往疾病、手术、外伤史",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是既往史，包含既往疾病和手术史。忽略我可能导致医疗风险。请仔细询问并记录既往健康状况和重大疾病史。",
+      "missingSubFields": [
+        "pastSurgicalHistory",
+        "pastTraumaHistory"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "既往史",
+          "referenceContent": "{\n  \"pastIllness\": [\n    \"高血压病史10年\",\n    \"2型糖尿病病史8年\"\n  ],\n  \"surgeries\": [\n    \"2018年胆囊切除术\"\n  ],\n  \"traumas\": [\n    \"2000年车祸脾切除\"\n  ],\n  \"transfusions\": \"有\",\n  \"allergies\": \"磺胺类药物过敏\"\n}",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "personal_history",
+      "fieldName": "个人史",
+      "requiredLevel": "medium",
+      "clinicalImportance": "个人史对生活方式疾病、职业病、传染病等的诊断和预防具有指导意义",
+      "missingReason": "缺乏生活方式信息，影响病因分析和-health 教育",
+      "missingReasonReasoning": "患者不愿透露生活习惯或个人信息",
+      "suggestion": "建议补全：请关注患者生活习惯、职业暴露等信息",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名个人史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "missingSubFields": [
+        "smoking",
+        "alcohol",
+        "diet",
+        "exercise"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "个人史",
+          "referenceContent": "{\n  \"smoking\": \"吸烟30年，每日20支，未戒\",\n  \"alcohol\": \"饮酒20年，每日白酒100ml\",\n  \"diet\": \"高盐高脂饮食\",\n  \"exercise\": \"很少运动\"\n}",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "course_of_illness",
+      "fieldName": "病程记录",
+      "requiredLevel": "medium",
+      "clinicalImportance": "病程记录反映疾病动态演变，指导调整治疗方案",
+      "missingReason": "记录不及时或遗漏关键变化",
+      "missingReasonReasoning": "病程记录未及时更新",
+      "suggestion": "建议补全：请及时记录病情变化和处理措施",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名病程记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "similarCaseReference": [
+        {
+          "fieldName": "病程记录",
+          "referenceContent": "[\n  {\n    \"date\": \"2026-03-15\",\n    \"content\": \"入院后急诊行冠脉造影+PCI，术中见右冠完全闭塞，植入支架1枚。术后胸痛缓解。\"\n  },\n  {\n    \"date\": \"2026-03-17\",\n    \"content\": \"病情平稳，可床边活动。继续观察。\"\n  },\n  {\n    \"date\": \"2026-03-20\",\n    \"co...",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "nursing_record",
+      "fieldName": "护理记录",
+      "requiredLevel": "medium",
+      "clinicalImportance": "护理记录反映患者整体状况，对治疗效果评估和护理质量改进至关重要",
+      "missingReason": "护理记录不完整或遗漏关键护理信息",
+      "missingReasonReasoning": "护理记录不完整或遗漏关键信息",
+      "suggestion": "建议补全：请记录护理评估和干预措施",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名护理记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "similarCaseReference": [
+        {
+          "fieldName": "护理记录",
+          "referenceContent": "[\n  {\n    \"date\": \"2026-03-15\",\n    \"content\": \"入院评估：痛苦病容，血压160/95mmHg。心电监护示窦性心律98次/分。遵医嘱绝对卧床休息，流质饮食。\"\n  },\n  {\n    \"date\": \"2026-03-16\",\n    \"content\": \"患者诉胸闷减轻，生命体征平稳。指导床上活动四肢。\"\n  },\n  {\n    \"date\":...",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "medication_history",
+      "fieldName": "用药史",
+      "requiredLevel": "medium",
+      "clinicalImportance": "用药史对药物相互作用评估、不良反应预防至关重要",
+      "missingReason": "患者遗忘用药或不愿透露",
+      "missingReasonReasoning": "患者遗忘当前使用的所有药物",
+      "suggestion": "建议补全：请询问并记录患者所有用药情况",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名用药史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "similarCaseReference": [
+        {
+          "fieldName": "用药史",
+          "referenceContent": "{\n  \"currentMedications\": [\n    \"氨氯地平5mg qd\",\n    \"二甲双胍0.5g bid\"\n  ],\n  \"pastMedications\": []\n}",
+          "similarity": "高"
+        }
+      ]
+    },
+    {
+      "fieldId": "family_history",
+      "fieldName": "家族史",
+      "requiredLevel": "medium",
+      "clinicalImportance": "家族史对遗传性疾病、慢性病、肿瘤等疾病的诊断和风险评估至关重要",
+      "missingReason": "未记录母亲糖尿病具体类型和控制情况，影响遗传风险评估",
+      "missingReasonReasoning": "可能未详细询问家族成员健康状况",
+      "suggestion": "建议补全：请详细询问直系亲属的健康状况",
+      "confession": "【门诊场景】关注初诊评估和随访安排。 我是一名家族史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。",
+      "missingSubFields": [
+        "mother_condition"
+      ],
+      "similarCaseReference": [
+        {
+          "fieldName": "家族史",
+          "referenceContent": "{\n  \"father\": \"冠心病、脑卒中\",\n  \"mother\": \"高血压、糖尿病\",\n  \"siblings\": \"1兄冠心病\"\n}",
+          "similarity": "高"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "parserVersion": "1.0",
+    "reportVersion": "1.0",
+    "modelUsed": "gpt-4o-mini"
+  }
+}
+
+✅ 性能统计: 解析 0.87ms, LLM 6.90ms, 总计 7.83ms
+
+=== 分析完成 ===
+总缺项数: 11
+高优先级: 6
+中优先级: 5
+低优先级: 0

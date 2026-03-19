@@ -1,0 +1,164 @@
+{
+  "patientInfo": {
+    "id": "OUTP002",
+    "name": "张华",
+    "gender": "女",
+    "age": 28,
+    "birthday": "1998-02-20",
+    "occupation": "教师",
+    "contact": "158****9012"
+  },
+  "visitInfo": {
+    "visitId": "VOUT002",
+    "visitType": "门诊",
+    "visitDate": "2026-03-19",
+    "department": "骨科",
+    "doctor": "陈医生",
+    "visitNo": "20260319005"
+  },
+  "medicalRecord": {
+    "chief_complaint": "腰痛伴右下肢放射痛1个月，加重3天",
+    "present_illness": "患者1个月前搬重物后出现腰痛，呈持续性钝痛，向右下肢放射至小腿外侧，伴麻木感，咳嗽时加重。3天前弯腰时症状突然加重，行走困难。当地医院理疗效果不佳。",
+    "past_history": {
+      "pastIllness": ["无高血压、心脏病史"],
+      "surgeries": "无",
+      "traumas": ["2015年扭伤腰部"],
+      "transfusions": "无",
+      "allergies": "无"
+    },
+    "family_history": {
+      "father": "无类似疾病",
+      "mother": "无类似疾病",
+      "siblings": "无类似疾病"
+    },
+    "personal_history": {
+      "smoking": "偶尔吸烟，每日3-5支",
+      "alcohol": "偶尔饮酒",
+      "diet": "均衡",
+      "exercise": "较少运动，久坐工作"
+    },
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.6,
+        "pulse": 76,
+        "respiration": 16,
+        "bloodPressure": {
+          "systolic": 118,
+          "diastolic": 76
+        },
+        "spo2": 99
+      },
+      "generalStatus": "神清，体位被动，弯腰姿势",
+      "spine": "腰椎生理曲度变直，L4-L5棘突压痛(+)，向右下肢放射",
+      "neurological": {
+        "motor": "双下肢肌力V级",
+        "sensation": "右小腿外侧感觉减退",
+        "reflexes": "膝反射++，跟腱反射++"
+      },
+      "StraightLegRaiseTest": "右腿30度阳性，加强试验阳性"
+    },
+    "auxiliary_examination": {
+      "laboratory": [],
+      "imaging": [
+        {
+          "name": "腰椎MRI",
+          "result": "L4-L5椎间盘向右后外侧突出，压迫右侧神经根，硬膜囊受压",
+          "date": "2026-03-18"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "腰椎间盘突出症(L4-L5)",
+        "icd10": "M51.202",
+        "certainty": "临床诊断",
+        "evidence": "典型腰痛伴坐骨神经痛，MRI证实L4-L5椎间盘突出"
+      },
+      "secondaryDiagnosis": []
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "甲钴胺片",
+          "dose": "0.5mg",
+          "frequency": "每日3次",
+          "route": "口服",
+          "duration": "4周"
+        },
+        {
+          "name": "塞来昔布胶囊",
+          "dose": "200mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "2周"
+        },
+        {
+          "name": "乙酰氨基酚片",
+          "dose": "0.5g",
+          "frequency": "必要时",
+          "route": "口服",
+          "duration": "按需"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "腰椎牵引治疗",
+          "date": "2026-03-20",
+          "indication": "腰椎间盘突出症保守治疗",
+          "notes": "每日1次，每次20分钟，共10次"
+        },
+        {
+          "name": "康复训练指导",
+          "date": "2026-03-20",
+          "indication": "预防复发",
+          "notes": "指导腰背肌功能锻炼"
+        }
+      ],
+      "lifestyleAdvice": [
+        "避免久坐久站，每小时站起来活动5-10分钟",
+        "避免弯腰搬重物",
+        "加强腰背肌锻炼（如小燕飞、五点支撑）",
+        "控制体重",
+        "1周后复诊"
+      ]
+    },
+    "course_of_illness": "病情进行性加重，影响生活。",
+    "nursing_record": {
+      "assessment": {
+        "physical": "腰痛剧烈，活动受限",
+        "psychological": "焦虑，担心不能工作",
+        "social": "家庭支持良好"
+      },
+      "measures": [
+        "疼痛管理：指导正确服药",
+        "体位指导：建议卧床休息，保持正确姿势",
+        "健康教育：解释疾病预后"
+      ],
+      "evaluation": "患者理解并配合治疗"
+    },
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "已签署治疗同意书",
+      "specialProcedures": [
+        {
+          "name": "腰椎牵引治疗",
+          "consented": true
+        }
+      ]
+    }
+  },
+  "meta": {
+    "recordType": "门诊电子病历",
+    "recordDate": "2026-03-19",
+    "status": "完整病历",
+    "version": "1.0"
+  }
+}

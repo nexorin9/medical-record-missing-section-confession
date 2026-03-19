@@ -1,0 +1,152 @@
+{
+  "patientInfo": {
+    "id": "EM20260320001",
+    "name": "周强",
+    "gender": "男",
+    "age": 28,
+    "birthday": "1998-06-25",
+    "occupation": "快递员",
+    "contact": "158****6543"
+  },
+  "visitInfo": {
+    "visitId": "VIS20260320005",
+    "visitType": "急诊",
+    "visitDate": "2026-03-20",
+    "department": "急诊科",
+    "doctor": "急诊医生"
+  },
+  "medicalRecord": {
+    "chief_complaint": " intoxicated 2小时",
+    "present_illness": "患者2小时前因家庭矛盾饮白酒约500ml，随后出现意识模糊、呕吐胃内容物多次，无法回答问题，由家属送入急诊。",
+    "past_history": {
+      "pastIllness": ["无重大疾病史"],
+      "surgeries": [],
+      "traumas": ["2022年车祸致肋骨骨折"],
+      "transfusions": "无",
+      "allergies": ""
+    },
+    "family_history": {
+      "father": "无",
+      "mother": "无",
+      "siblings": "无"
+    },
+    "personal_history": {
+      "smoking": "吸烟5年，每日约10-15支",
+      "alcohol": "饮酒5年，每周约3-4次，每次200-300ml",
+      "diet": "",
+      "exercise": ""
+    },
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.2,
+        "pulse": 98,
+        "respiration": 14,
+        "bloodPressure": {
+          "systolic": 135,
+          "diastolic": 85
+        },
+        "spo2": 96
+      },
+      "generalStatus": "昏迷状态，GCS 10分",
+      "chest": "双肺呼吸音清",
+      "heart": "心率98次/分，律齐",
+      "abdomen": "腹软",
+      "extremities": "四肢肌力对称"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "血酒精浓度",
+          "result": "250 mg/dL",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "血糖",
+          "result": "4.2 mmol/L",
+          "date": "2026-03-20"
+        }
+      ],
+      "imaging": [
+        {
+          "name": "头颅CT",
+          "result": "未见明显异常",
+          "date": "2026-03-20",
+          "findings": "排除颅内出血"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "急性酒精中毒",
+        "icd10": "F10.2",
+        "certainty": "临床诊断"
+      },
+      "secondaryDiagnosis": []
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "维生素B1",
+          "dose": "100mg",
+          "frequency": "静脉滴注，每日1次",
+          "route": "静脉滴注",
+          "duration": "3天"
+        },
+        {
+          "name": "维生素B6",
+          "dose": "100mg",
+          "frequency": "静脉滴注，每日1次",
+          "route": "静脉滴注",
+          "duration": "3天"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "洗胃",
+          "date": "2026-03-20",
+          "indication": "急性酒精中毒",
+          "notes": "已行洗胃处理"
+        }
+      ],
+      "lifestyleAdvice": [
+        "戒酒",
+        "规律作息",
+        "心理辅导"
+      ]
+    }
+  },
+  "missingSections": [
+    {
+      "field": "present_illness",
+      "missingFields": ["alcoholQuantity", "Timeline"],
+      "impact": "饮酒量和时间记录不详细，影响诊疗判断"
+    },
+    {
+      "field": "past_history",
+      "missingFields": ["pastSurgicalHistory", "pastTraumaHistory"],
+      "impact": "手术和外伤史记录不完整"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications"],
+      "impact": "未记录 current 用药，存在药物相互作用风险"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": ["drugAllergies", "foodAllergies"],
+      "impact": "未记录过敏史，存在用药安全风险"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": ["emergencyTreatmentConsent"],
+      "impact": "急诊治疗同意书可能未签署，存在法律风险"
+    }
+  ],
+  "meta": {
+    "recordType": "急诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "急诊病历",
+    "emergency": true,
+    "triageLevel": "II级"
+  }
+}

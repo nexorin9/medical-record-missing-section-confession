@@ -1,0 +1,51 @@
+{
+  "patientInfo": {
+    "id": "OP20260320002",
+    "name": "李明",
+    "gender": "男",
+    "age": 45,
+    "birthday": "1981-05-12",
+    "occupation": "公司职员",
+    "contact": "138****1234"
+  },
+  "visitInfo": {
+    "visitId": "VIS20260320002",
+    "visitType": "门诊",
+    "visitDate": "2026-03-20",
+    "department": "消化内科",
+    "doctor": "张医生"
+  },
+  "medicalRecord": {
+    "chief_complaint": "上腹隐痛1月",
+    "present_illness": "患者1月前开始出现上腹隐痛，餐后明显，无恶心、呕吐，无反酸、烧心。自行服用胃药（具体不详）效果不佳。",
+    "past_history": {
+      "pastIllness": ["胃病史"],
+      "surgeries": [],
+      "traumas": [],
+      "transfusions": "无",
+      "allergies": ""
+    },
+    "family_history": {
+      "father": "胃癌",
+      "mother": "高血压",
+      "siblings": "无类似疾病"
+    },
+    "personal_history": {
+      "smoking": "吸烟20年，每日约10支",
+      "alcohol": "饮酒10年，每日约2两",
+      "diet": "饮食不规律",
+      "exercise": "" /*
+      "employee_number": 5
+    },
+    {
+      "name": "急诊病历",
+      "type": "急诊",
+      "missing": {
+        "course_of_illness": false,
+        "nursing_record": false,
+        "consent_forms": true
+      }
+    }],
+    "total": 5
+  }
+}

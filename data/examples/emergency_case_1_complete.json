@@ -1,0 +1,199 @@
+{
+  "patientInfo": {
+    "id": "ER001",
+    "name": "陈明",
+    "gender": "男",
+    "age": 12,
+    "birthday": "2014-07-22",
+    "occupation": "学生",
+    "contact": "135****2345"
+  },
+  "visitInfo": {
+    "visitId": "VER001",
+    "visitType": "急诊",
+    "visitDate": "2026-03-20",
+    "department": "急诊科",
+    "doctor": "周医生",
+    "triageLevel": "二级（急症）",
+    "observationTime": "2小时"
+  },
+  "medicalRecord": {
+    "chief_complaint": "发热伴皮疹1天，意识模糊30分钟",
+    "present_illness": "患者1天前出现发热，最高体温39.5℃，伴头痛、全身不适，未就医。30分钟前出现意识模糊、calls无助，由家人送至我院急诊。",
+    "past_history": {
+      "pastIllness": ["2023年腮腺炎"],
+      "surgeries": "无",
+      "traumas": "无",
+      "transfusions": "无",
+      "allergies": "青霉素过敏"
+    },
+    "family_history": {
+      "father": "无特殊",
+      "mother": "无特殊",
+      "siblings": "妹妹健康"
+    },
+    "personal_history": {
+      "smoking": "无",
+      "alcohol": "无",
+      "diet": "均衡",
+      "exercise": "正常"
+    },
+    "emergency_diagnosis": "发热待查：流行性脑脊髓膜炎？",
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 40.2,
+        "pulse": 120,
+        "respiration": 28,
+        "bloodPressure": {
+          "systolic": 90,
+          "diastolic": 60
+        },
+        "spo2": 92
+      },
+      "generalStatus": "意识模糊，急性热病容",
+      "skin": "全身皮肤黏膜可见淤点、淤斑，以躯干四肢为著",
+      "neck": "颈强直，Kernig征(+)，Brudinski征(+)",
+      "heart": "心率120次/分，律齐，心音略低钝",
+      "lungs": "双肺呼吸音清"
+    },
+    "auxiliary_examination": {
+      " bedsideTests": [
+        {
+          "name": "快速抗原检测",
+          "result": "脑膜炎奈瑟菌抗原阳性",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "末梢血糖",
+          "result": "5.2mmol/L",
+          "date": "2026-03-20"
+        }
+      ],
+      "laboratory": [
+        {
+          "name": "血常规",
+          "result": "WBC 25.8x10^9/L, N% 92%",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "C反应蛋白",
+          "result": "150mg/L",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "血气分析",
+          "result": "pH 7.30, PaCO2 35mmHg, PaO2 65mmHg",
+          "date": "2026-03-20"
+        }
+      ],
+      "imaging": []
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "流行性脑脊髓膜炎",
+        "icd10": "A39.901",
+        "certainty": "临床诊断",
+        "evidence": "典型症状体征+快速抗原检测阳性"
+      },
+      "secondaryDiagnosis": []
+    },
+    "treatment_plan": {
+      "emergencyOrders": [
+        "立即气管插管",
+        "机械通气支持",
+        "扩容抗休克",
+        "大剂量抗生素"
+      ],
+      "medications": [
+        {
+          "name": "头孢曲松钠",
+          "dose": "4.0g",
+          "frequency": "每12小时1次",
+          "route": "静脉滴注",
+          "duration": "至少7天"
+        },
+        {
+          "name": "甘露醇注射液",
+          "dose": "200ml",
+          "frequency": "每8小时1次",
+          "route": "静脉滴注",
+          "duration": "3天"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "气管插管+机械通气",
+          "date": "2026-03-20",
+          "indication": "呼吸衰竭",
+          "notes": "已成功插管"
+        },
+        {
+          "name": "腰椎穿刺术",
+          "date": "2026-03-20",
+          "indication": "明确诊断",
+          "notes": "因病情危重暂缓"
+        }
+      ],
+      "lifestyleAdvice": []
+    },
+    "course_of_illness": [
+      {
+        "date": "2026-03-20 14:00",
+        "content": "急诊入院，意识模糊，皮肤淤斑，生命体征不稳定。"
+      },
+      {
+        "date": "2026-03-20 14:10",
+        "content": "气管插管机械通气，扩容治疗， head 体液2000ml。"
+      },
+      {
+        "date": "2026-03-20 14:30",
+        "content": "转入ICU继续抢救。"
+      }
+    ],
+    "nursing_record": [
+      {
+        "date": "2026-03-20 14:00",
+        "content": "急诊评估：T40.2℃，意识模糊，皮肤淤斑。 rapid 评估，启动抢救流程。"
+      },
+      {
+        "date": "2026-03-20 14:15",
+        "content": "气管插管成功，机械通气支持。建立静脉通路，扩容。"
+      }
+    ],
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [
+        {
+          "name": "青霉素",
+          "reaction": "皮疹、过敏性休克"
+        }
+      ],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "已签署急诊抢救知情同意书",
+      "specialProcedures": [
+        {
+          "name": "气管插管",
+          "consented": true,
+          "date": "2026-03-20"
+        },
+        {
+          "name": "静脉输液",
+          "consented": true,
+          "date": "2026-03-20"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "recordType": "急诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "完整病历",
+    "version": "1.0"
+  }
+}

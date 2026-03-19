@@ -1,0 +1,232 @@
+
+⚠️  警告：LLM_API_KEY 未设置
+   • 将使用 mock 模式，无法调用真实 LLM API
+
+[2026/3/20 03:58:48] [32mINFO[0m - 正在处理文件: data/sample_patient.json
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>病历缺项自白书</title>
+
+      <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 25px; }
+        .meta { color: #7f8c8d; font-size: 0.9em; margin-bottom: 20px; }
+        table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .priority-high { background-color: #ffebee; border-left: 4px solid #e74c3c; }
+        .priority-medium { background-color: #fff3e0; border-left: 4px solid #f39c12; }
+        .priority-low { background-color: #e8f5e9; border-left: 4px solid #27ae60; }
+        .confession { background-color: #f8f9fa; border-left: 4px solid #6c757d; padding: 15px; margin: 10px 0; font-style: italic; color: #495057; }
+        .suggestion { background-color: #e3f2fd; padding: 10px; border-radius: 4px; margin: 5px 0; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; color: white; }
+        .badge-high { background-color: #e74c3c; }
+        .badge-medium { background-color: #f39c12; }
+        .badge-low { background-color: #27ae60; }
+        ul { padding-left: 20px; }
+      </style>
+    
+</head>
+<body>
+<h1>病历缺项自白书</h1>
+<p class="meta">报告生成时间: 2026/3/20 03:58:48</p>
+<h2>📋 患者信息</h2>
+<ul>
+<li>患者ID: PAT20260320001</li>
+<li>姓名: 张伟</li>
+<li>年龄: 45 岁</li>
+<li>性别: 男</li>
+</ul>
+<h2>🏥 就诊信息</h2>
+<ul>
+<li>科室: 心血管内科</li>
+<li>医生: 李医生</li>
+</ul>
+<h2>📊 缺项摘要</h2>
+<table>
+<thead><tr><th>优先级</th><th>数量</th></tr></thead>
+<tbody>
+<tr><td><span class="badge badge-high">高</span></td><td>6</td></tr>
+<tr><td><span class="badge badge-medium">中</span></td><td>5</td></tr>
+<tr><td><span class="badge badge-low">低</span></td><td>0</td></tr>
+<tr><td><strong>总计</strong></td><td><strong>11</strong></td></tr>
+</tbody></table>
+<h2>📝 缺项详情</h2>
+<div class="priority-high">
+<h3><span class="badge badge-high">1</span> 手术记录</h3>
+<p><strong>缺失内容:</strong> 未及时书写或遗漏关键手术信息</p>
+<p><strong>临床重要性:</strong> 手术记录是手术质量管理和医疗安全的重要依据</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请根据临床需要补充相关字段</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名手术记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+</div>
+
+<div class="priority-high">
+<h3><span class="badge badge-high">2</span> 出院记录</h3>
+<p><strong>缺失内容:</strong> 出院记录不完整或遗漏出院医嘱</p>
+<p><strong>临床重要性:</strong> 出院记录是患者后续诊疗和随访的重要依据</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请根据临床需要补充相关字段</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名出院记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>出院记录</strong> (相似度: 高): {
+  "admissionDiagnosis": "急性前壁心肌梗死",
+  "dischargeDiagnosis": "急性前壁心肌梗死",
+  "tre...</li>
+</ul></div>
+</div>
+
+<div class="priority-high">
+<h3><span class="badge badge-high">3</span> 知情同意书</h3>
+<p><strong>缺失内容:</strong> 冠脉造影同意书未签署，存在医疗法律风险</p>
+<p><strong>临床重要性:</strong> 知情同意书是医疗行为合法性的法律保障</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请确保重要医疗行为前完成知情同意</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名知情同意书记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>知情同意书</strong> (相似度: 高): {
+  "informedConsent": "已签署多种知情同意书",
+  "specialProcedures": [
+    {
+      "name"...</li>
+</ul></div>
+<small>具体缺项: angiographyConsent</small>
+</div>
+
+<div class="priority-high">
+<h3><span class="badge badge-high">4</span> 过敏史</h3>
+<p><strong>缺失内容:</strong> 仅记录药物过敏，遗漏其他过敏原</p>
+<p><strong>临床重要性:</strong> 过敏史直接关系到患者用药安全，是医疗安全的红线</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请详细询问并记录所有过敏史</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名过敏史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>过敏史</strong> (相似度: 高): {
+  "drugAllergies": [
+    {
+      "name": "磺胺类药物",
+      "reaction": "皮疹、休克"
+  ...</li>
+</ul></div>
+<small>具体缺项: foodAllergies, environmentalAllergies</small>
+</div>
+
+<div class="priority-high">
+<h3><span class="badge badge-high">5</span> 现病史</h3>
+<p><strong>缺失内容:</strong> 未详细记录 nitroglycerin 的具体反应，影响心绞痛诊断</p>
+<p><strong>临床重要性:</strong> 现病史是疾病诊断的核心依据，直接影响诊断和治疗方案制定</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请详细记录发病情况、症状特点、诊治经过</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是现病史，描述病情发展的完整故事。缺少我，诊断会失去依据。请按时间顺序记录症状变化、诊疗经过及效果。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>现病史</strong> (相似度: 高): 患者5小时前无明显诱因出现胸骨后闷痛，呈压榨性，伴胸闷、大汗淋漓，无放射痛，含服硝酸甘油不能缓解。急诊接送至我院。</li>
+</ul></div>
+<small>具体缺项: treatmentResponse</small>
+</div>
+
+<div class="priority-high">
+<h3><span class="badge badge-high">6</span> 既往史</h3>
+<p><strong>缺失内容:</strong> 遗漏手术和外伤史，影响全面健康评估</p>
+<p><strong>临床重要性:</strong> 既往史对诊断当前疾病、评估手术风险、选择治疗方案具有重要参考价值</p>
+<div class="suggestion"><strong>建议补全:</strong> 必须补全：请询问并记录既往疾病、手术、外伤史</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是既往史，包含既往疾病和手术史。忽略我可能导致医疗风险。请仔细询问并记录既往健康状况和重大疾病史。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>既往史</strong> (相似度: 高): {
+  "pastIllness": [
+    "高血压病史10年",
+    "2型糖尿病病史8年"
+  ],
+  "surgeries": [
+    "...</li>
+</ul></div>
+<small>具体缺项: pastSurgicalHistory, pastTraumaHistory</small>
+</div>
+
+<div class="priority-medium">
+<h3><span class="badge badge-medium">7</span> 个人史</h3>
+<p><strong>缺失内容:</strong> 缺乏生活方式信息，影响病因分析和-health 教育</p>
+<p><strong>临床重要性:</strong> 个人史对生活方式疾病、职业病、传染病等的诊断和预防具有指导意义</p>
+<div class="suggestion"><strong>建议补全:</strong> 建议补全：请关注患者生活习惯、职业暴露等信息</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名个人史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>个人史</strong> (相似度: 高): {
+  "smoking": "吸烟30年，每日20支，未戒",
+  "alcohol": "饮酒20年，每日白酒100ml",
+  "diet": "高盐高脂...</li>
+</ul></div>
+<small>具体缺项: smoking, alcohol, diet, exercise</small>
+</div>
+
+<div class="priority-medium">
+<h3><span class="badge badge-medium">8</span> 病程记录</h3>
+<p><strong>缺失内容:</strong> 记录不及时或遗漏关键变化</p>
+<p><strong>临床重要性:</strong> 病程记录反映疾病动态演变，指导调整治疗方案</p>
+<div class="suggestion"><strong>建议补全:</strong> 建议补全：请及时记录病情变化和处理措施</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名病程记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>病程记录</strong> (相似度: 高): [
+  {
+    "date": "2026-03-15",
+    "content": "入院后急诊行冠脉造影+PCI，术中见右冠完全闭塞，植入支架1枚。...</li>
+</ul></div>
+</div>
+
+<div class="priority-medium">
+<h3><span class="badge badge-medium">9</span> 护理记录</h3>
+<p><strong>缺失内容:</strong> 护理记录不完整或遗漏关键护理信息</p>
+<p><strong>临床重要性:</strong> 护理记录反映患者整体状况，对治疗效果评估和护理质量改进至关重要</p>
+<div class="suggestion"><strong>建议补全:</strong> 建议补全：请记录护理评估和干预措施</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名护理记录记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>护理记录</strong> (相似度: 高): [
+  {
+    "date": "2026-03-15",
+    "content": "入院评估：痛苦病容，血压160/95mmHg。心电监护示窦性心律...</li>
+</ul></div>
+</div>
+
+<div class="priority-medium">
+<h3><span class="badge badge-medium">10</span> 用药史</h3>
+<p><strong>缺失内容:</strong> 患者遗忘用药或不愿透露</p>
+<p><strong>临床重要性:</strong> 用药史对药物相互作用评估、不良反应预防至关重要</p>
+<div class="suggestion"><strong>建议补全:</strong> 建议补全：请询问并记录患者所有用药情况</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名用药史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>用药史</strong> (相似度: 高): {
+  "currentMedications": [
+    "氨氯地平5mg qd",
+    "二甲双胍0.5g bid"
+  ],
+  "pastMed...</li>
+</ul></div>
+</div>
+
+<div class="priority-medium">
+<h3><span class="badge badge-medium">11</span> 家族史</h3>
+<p><strong>缺失内容:</strong> 未记录母亲糖尿病具体类型和控制情况，影响遗传风险评估</p>
+<p><strong>临床重要性:</strong> 家族史对遗传性疾病、慢性病、肿瘤等疾病的诊断和风险评估至关重要</p>
+<div class="suggestion"><strong>建议补全:</strong> 建议补全：请详细询问直系亲属的健康状况</div>
+<div class="confession"><strong>缺席的呐喊:</strong><br>【门诊场景】关注初诊评估和随访安排。 我是一名家族史记录者，我的缺失可能影响医疗质量和患者安全。请根据临床规范补全相关信息。</div>
+<div class="similar-reference"><strong>Similar Case Reference（相似病例补全参考）:</strong><ul>
+<li><strong>家族史</strong> (相似度: 高): {
+  "father": "冠心病、脑卒中",
+  "mother": "高血压、糖尿病",
+  "siblings": "1兄冠心病"
+}</li>
+</ul></div>
+<small>具体缺项: mother_condition</small>
+</div>
+
+<hr>
+<p><em>本报告由病历空缺自白书生成</em></p>
+<p><em>模型: gpt-4o-mini</em></p>
+</body>
+</html>
+
+✅ 性能统计: 解析 0.86ms, LLM 7.01ms, 总计 7.93ms
+
+=== 分析完成 ===
+总缺项数: 11
+高优先级: 6
+中优先级: 5
+低优先级: 0

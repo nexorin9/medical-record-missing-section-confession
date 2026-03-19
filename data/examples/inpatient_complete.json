@@ -1,0 +1,158 @@
+{
+  "patientInfo": {
+    "id": "IP20260320001",
+    "name": "赵华",
+    "gender": "男",
+    "age": 58,
+    "birthday": "1968-02-20",
+    "occupation": "工人",
+    "contact": "150****9876"
+  },
+  "visitInfo": {
+    "visitId": "VIS20260320003",
+    "visitType": "住院",
+    "visitDate": "2026-03-15",
+    "department": "心血管内科",
+    "doctor": "王医生",
+    "bedNumber": "心内12床",
+    "admissionDate": "2026-03-15",
+    "dischargeDate": "2026-03-20"
+  },
+  "medicalRecord": {
+    "chief_complaint": "胸闷、气促5天，加重1天",
+    "present_illness": "患者5天前劳累后出现胸闷、气促，呈阵发性，伴胸痛，为压榨性，持续约10分钟，休息后可缓解。1天前症状加重，胸痛持续时间延长至30分钟，伴大汗、恶心。",
+    "past_history": {
+      "pastIllness": ["高血压病史10年", "2型糖尿病病史8年"],
+      "surgeries": ["2020年行阑尾切除术"],
+      "traumas": ["无"],
+      "transfusions": "无",
+      "allergies": ""
+    },
+    "family_history": {
+      "father": "冠心病",
+      "mother": "2型糖尿病",
+      "siblings": "无"
+    },
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.8,
+        "pulse": 92,
+        "respiration": 22,
+        "bloodPressure": {
+          "systolic": 148,
+          "diastolic": 94
+        },
+        "spo2": 94
+      },
+      "generalStatus": "神清，痛苦病容",
+      "chest": "双肺呼吸音粗，未闻及明显干湿性啰音",
+      "heart": "心界向左下扩大，心率92次/分，律齐，心音低钝，A2>P2",
+      "abdomen": "腹平软，无压痛、反跳痛",
+      "extremities": "双下肢轻度水肿"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "心肌酶谱",
+          "result": "CK 250 U/L，CK-MB 45 U/L，Troponin I 0.5 ng/mL",
+          "date": "2026-03-15"
+        },
+        {
+          "name": "血常规",
+          "result": "WBC 12.5×10^9/L，N 85%",
+          "date": "2026-03-15"
+        },
+        {
+          "name": "生化",
+          "result": " Glu 8.2 mmol/L，Cr 98 μmol/L",
+          "date": "2026-03-15"
+        }
+      ],
+      "imaging": [
+        {
+          "name": "心电图",
+          "result": "V1-V4导联ST段压低0.1-0.2mV",
+          "date": "2026-03-15",
+          "findings": "前壁心肌缺血"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "冠状动脉粥样硬化性心脏病",
+        "icd10": "I20.9",
+        "certainty": "临床诊断",
+        "type": "不稳定型心绞痛"
+      },
+      "secondaryDiagnosis": [
+        {
+          "name": "高血压病",
+          "icd10": "I10.9",
+          "certainty": "临床诊断"
+        },
+        {
+          "name": "2型糖尿病",
+          "icd10": "E11.9",
+          "certainty": "临床诊断"
+        }
+      ]
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "阿司匹林",
+          "dose": "100mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "阿托伐他汀",
+          "dose": "20mg",
+          "frequency": "每晚1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "硝酸甘油",
+          "dose": "0.5mg",
+          "frequency": "舌下含服，必要时",
+          "route": "舌下含服",
+          "duration": "按需"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "冠脉造影检查",
+          "date": "2026-03-18",
+          "indication": "明确冠脉病变程度",
+          "notes": "准备行PCI术"
+        }
+      ],
+      "lifestyleAdvice": [
+        "低盐低脂饮食",
+        "戒烟限酒",
+        "规律运动",
+        "监测血压、血糖"
+      ]
+    },
+    "course_of_illness": {
+      "entries": [
+        {
+          "date": "2026-03-15",
+          "content": "患者因胸闷、气促入院，完善检查后诊断为不稳定型心绞痛，给予抗血小板、调脂等治疗。"
+        },
+        {
+          "date": "2026-03-16",
+          "content": "患者症状稍缓解，继续观察。"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "recordType": "住院电子病历",
+    "recordDate": "2026-03-20",
+    "status": "住院病历",
+    "lengthOfStay": 5
+  }
+}

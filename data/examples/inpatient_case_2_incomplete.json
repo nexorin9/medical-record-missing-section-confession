@@ -1,0 +1,125 @@
+{
+  "patientInfo": {
+    "id": "INP002",
+    "name": "刘芳",
+    "gender": "女",
+    "age": 42,
+    "birthday": "1984-06-18",
+    "occupation": "会计",
+    "contact": "136****7890"
+  },
+  "visitInfo": {
+    "visitId": "VINP002",
+    "visitType": "住院",
+    "admissionDate": "2026-03-18",
+    "department": "普外科",
+    "doctor": "孙医生"
+  },
+  "medicalRecord": {
+    "chief_complaint": "腹痛2天",
+    "present_illness": "腹痛2天。",
+    "past_history": {},
+    "family_history": {},
+    "personal_history": {},
+    "physical_examination": {},
+    "auxiliary_examination": {},
+    "diagnosis": {},
+    "treatment_plan": {
+      "medications": []
+    },
+    "course_of_illness": [],
+    "nursing_record": [],
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "",
+      "specialProcedures": []
+    },
+    "discharge_summary": {}
+  },
+  "missingSections": [
+    {
+      "field": "present_illness",
+      "missingFields": true,
+      "impact": "现病史过于简略"
+    },
+    {
+      "field": "past_history",
+      "missingFields": true,
+      "impact": "既往史缺失"
+    },
+    {
+      "field": "family_history",
+      "missingFields": true,
+      "impact": "家族史缺失"
+    },
+    {
+      "field": "personal_history",
+      "missingFields": true,
+      "impact": "个人史缺失"
+    },
+    {
+      "field": "physical_examination",
+      "missingFields": true,
+      "impact": "体格检查缺失"
+    },
+    {
+      "field": "auxiliary_examination",
+      "missingFields": true,
+      "impact": "辅助检查缺失"
+    },
+    {
+      "field": "diagnosis",
+      "missingFields": true,
+      "impact": "诊断缺失"
+    },
+    {
+      "field": "treatment_plan",
+      "missingFields": true,
+      "impact": "治疗计划缺失"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "病程记录缺失"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": true,
+      "impact": "护理记录缺失"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications", "pastMedications"],
+      "impact": "用药史未记录"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": ["drugAllergies"],
+      "impact": "过敏史记录不完整"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": ["informedConsent"],
+      "impact": "知情同意书签署不规范"
+    },
+    {
+      "field": "discharge_summary",
+      "missingFields": true,
+      "impact": "出院记录缺失"
+    }
+  ],
+  "meta": {
+    "recordType": "住院电子病历",
+    "recordDate": "2026-03-18",
+    "status": "严重缺项病历",
+    "version": "1.0"
+  }
+}

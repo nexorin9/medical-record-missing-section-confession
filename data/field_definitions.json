@@ -1,0 +1,174 @@
+{
+  "fields": [
+    {
+      "id": "chief_complaint",
+      "name": "主诉",
+      "chineseDescription": "患者本次就诊最主要的不适症状或体征，通常是患者感受最痛苦的症状",
+      "requiredLevel": "high",
+      "minLength": 5,
+      "maxLength": 50,
+      "clinicalImportance": "主诉是疾病诊断的起点，引导医生的初步判断和诊疗方向",
+      "commonMissingReason": "患者无法准确描述或家属代述不准确"
+    },
+    {
+      "id": "present_illness",
+      "name": "现病史",
+      "chineseDescription": "描述本次疾病的全过程，包括发病情况、主要症状特点、病情演变及诊治经过",
+      "requiredLevel": "high",
+      "minLength": 100,
+      "maxLength": 2000,
+      "clinicalImportance": "现病史是疾病诊断的核心依据，直接影响诊断和治疗方案制定",
+      "commonMissingReason": "记录不完整，遗漏症状演变过程或治疗反应"
+    },
+    {
+      "id": "past_history",
+      "name": "既往史",
+      "chineseDescription": "记录患者过去的健康状况和疾病史，包括既往疾病、手术、外伤、输血、食物或药物过敏、预防接种等",
+      "requiredLevel": "high",
+      "minLength": 50,
+      "maxLength": 1000,
+      "clinicalImportance": "既往史对诊断当前疾病、评估手术风险、选择治疗方案具有重要参考价值",
+      "commonMissingReason": "患者遗忘或不重视既往病史"
+    },
+    {
+      "id": "family_history",
+      "name": "家族史",
+      "chineseDescription": "记录与患者疾病可能相关的家族成员健康状况，特别是遗传性或易感性疾病",
+      "requiredLevel": "medium",
+      "minLength": 10,
+      "maxLength": 500,
+      "clinicalImportance": "家族史对遗传性疾病、慢性病、肿瘤等疾病的诊断和风险评估至关重要",
+      "commonMissingReason": "患者不了解家族病史或不愿透露"
+    },
+    {
+      "id": "personal_history",
+      "name": "个人史",
+      "chineseDescription": "记录患者的生活习惯、职业暴露、饮食作息、嗜好、心理状态等",
+      "requiredLevel": "medium",
+      "minLength": 20,
+      "maxLength": 500,
+      "clinicalImportance": "个人史对生活方式疾病、职业病、传染病等的诊断和预防具有指导意义",
+      "commonMissingReason": "患者不愿透露生活习惯或个人信息"
+    },
+    {
+      "id": "physical_examination",
+      "name": "体格检查",
+      "chineseDescription": "医生对患者进行的系统性身体检查，包括生命体征、一般状态和各系统检查",
+      "requiredLevel": "high",
+      "minLength": 50,
+      "maxLength": 1500,
+      "clinicalImportance": "体格检查是疾病诊断的基础，与症状结合可形成初步诊断",
+      "commonMissingReason": "记录不全面，遗漏阳性体征或关键阴性体征"
+    },
+    {
+      "id": "auxiliary_examination",
+      "name": "辅助检查",
+      "chineseDescription": "各项实验室检查和影像学检查结果，包括血常规、尿常规、生化、影像学等",
+      "requiredLevel": "high",
+      "minLength": 20,
+      "maxLength": 3000,
+      "clinicalImportance": "辅助检查是疾病确诊和鉴别诊断的关键依据",
+      "commonMissingReason": "检查项目遗漏或结果未及时录入"
+    },
+    {
+      "id": "diagnosis",
+      "name": "诊断",
+      "chineseDescription": "医生根据病史、体征和检查结果作出的疾病诊断，包括主要诊断和次要诊断",
+      "requiredLevel": "high",
+      "minLength": 10,
+      "maxLength": 500,
+      "clinicalImportance": "诊断是疾病治疗和管理的起点，直接影响后续诊疗决策",
+      "commonMissingReason": "诊断不明确或诊断遗漏"
+    },
+    {
+      "id": "treatment_plan",
+      "name": "治疗计划",
+      "chineseDescription": "包括治疗方案、药物选择、手术计划、康复指导等",
+      "requiredLevel": "high",
+      "minLength": 20,
+      "maxLength": 1000,
+      "clinicalImportance": "治疗计划是疾病管理的核心，直接影响治疗效果和预后",
+      "commonMissingReason": "治疗计划不具体或遗漏关键步骤"
+    },
+    {
+      "id": "course_of_illness",
+      "name": "病程记录",
+      "chineseDescription": "记录疾病过程中症状、体征、检查结果的变化及处理措施",
+      "requiredLevel": "medium",
+      "minLength": 50,
+      "maxLength": 2000,
+      "clinicalImportance": "病程记录反映疾病动态演变，指导调整治疗方案",
+      "commonMissingReason": "记录不及时或遗漏关键变化"
+    },
+    {
+      "id": "nursing_record",
+      "name": "护理记录",
+      "chineseDescription": "记录护理评估、护理措施、生命体征监测、护理效果评价等",
+      "requiredLevel": "medium",
+      "minLength": 30,
+      "maxLength": 1000,
+      "clinicalImportance": "护理记录反映患者整体状况，对治疗效果评估和护理质量改进至关重要",
+      "commonMissingReason": "护理记录不完整或遗漏关键护理信息"
+    },
+    {
+      "id": "surgery_record",
+      "name": "手术记录",
+      "chineseDescription": "记录手术名称、手术时间、术者、麻醉方式、手术过程、术中情况等",
+      "requiredLevel": "high",
+      "minLength": 50,
+      "maxLength": 1000,
+      "clinicalImportance": "手术记录是手术质量管理和医疗安全的重要依据",
+      "commonMissingReason": "未及时书写或遗漏关键手术信息"
+    },
+    {
+      "id": "discharge_summary",
+      "name": "出院记录",
+      "chineseDescription": "记录入院诊断、诊疗经过、出院诊断、出院情况、出院医嘱等",
+      "requiredLevel": "high",
+      "minLength": 100,
+      "maxLength": 1500,
+      "clinicalImportance": "出院记录是患者后续诊疗和随访的重要依据",
+      "commonMissingReason": "出院记录不完整或遗漏出院医嘱"
+    },
+    {
+      "id": "consent_forms",
+      "name": "知情同意书",
+      "chineseDescription": "包括手术同意书、特殊检查同意书、治疗同意书等法律文书",
+      "requiredLevel": "high",
+      "minLength": 10,
+      "maxLength": 500,
+      "clinicalImportance": "知情同意书是医疗行为合法性的法律保障",
+      "commonMissingReason": "遗漏签署或文书缺失"
+    },
+    {
+      "id": "medication_history",
+      "name": "用药史",
+      "chineseDescription": "记录患者当前使用的所有药物，包括处方药、非处方药、中药、保健品",
+      "requiredLevel": "medium",
+      "minLength": 10,
+      "maxLength": 500,
+      "clinicalImportance": "用药史对药物相互作用评估、不良反应预防至关重要",
+      "commonMissingReason": "患者遗忘用药或不愿透露"
+    },
+    {
+      "id": "allergy_history",
+      "name": "过敏史",
+      "chineseDescription": "记录药物、食物、其他物质的过敏史及过敏反应表现",
+      "requiredLevel": "high",
+      "minLength": 10,
+      "maxLength": 200,
+      "clinicalImportance": "过敏史直接关系到患者用药安全，是医疗安全的红线",
+      "commonMissingReason": "患者遗忘或不了解过敏史"
+    }
+  ],
+  "meta": {
+    "version": "1.0",
+    "source": "电子病历应用管理规范",
+    "lastUpdated": "2026-03-20",
+    "requiredLevels": {
+      "high": "高 - 缺失会影响诊断和治疗，存在医疗安全风险",
+      "medium": "中 - 缺失会影响诊疗质量，但不影响基本安全",
+      "low": "低 - 缺失影响较小，可根据情况补充"
+    }
+  }
+}

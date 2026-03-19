@@ -1,0 +1,186 @@
+{
+  "patientInfo": {
+    "id": "OUTP001",
+    "name": "李明",
+    "gender": "男",
+    "age": 32,
+    "birthday": "1994-08-15",
+    "occupation": "软件工程师",
+    "contact": "139****5678"
+  },
+  "visitInfo": {
+    "visitId": "VOUT001",
+    "visitType": "门诊",
+    "visitDate": "2026-03-20",
+    "department": "消化内科",
+    "doctor": "王医生",
+    "visitNo": "20260320001"
+  },
+  "medicalRecord": {
+    "chief_complaint": "上腹部隐痛伴反酸3个月，加重1周",
+    "present_illness": "患者3个月前无明显诱因出现上腹部隐痛，呈阵发性，餐后1小时发作，伴反酸、嗳气，无恶心、呕吐。1周前症状加重，疼痛频率增加，影响工作。自服奥美拉唑效果不佳。否认发热、黄疸、便血。",
+    "past_history": {
+      "pastIllness": ["无高血压、糖尿病史"],
+      "surgeries": ["2010年阑尾切除术"],
+      "traumas": ["2005年左前臂骨折"],
+      "transfusions": "无",
+      "allergies": "无药物过敏史"
+    },
+    "family_history": {
+      "father": "高血压",
+      "mother": "胃溃疡",
+      "siblings": "无类似疾病"
+    },
+    "personal_history": {
+      "smoking": "无",
+      "alcohol": "偶饮，每周1-2次，每次白酒20-30ml",
+      "diet": "规律，喜辛辣",
+      "exercise": "每周跑步3次，每次5公里"
+    },
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.5,
+        "pulse": 72,
+        "respiration": 18,
+        "bloodPressure": {
+          "systolic": 120,
+          "diastolic": 80
+        },
+        "spo2": 98
+      },
+      "generalStatus": "神清，体位自动，营养中等",
+      " HEAD ": "头颅无畸形，结膜无苍白，巩膜无黄染",
+      "neck": "颈软，颈静脉无怒张，甲状腺无肿大",
+      "chest": "双肺呼吸音清，未闻及干湿性啰音",
+      "heart": "心界不大，心率72次/分，律齐，心音正常，各瓣膜听诊区未闻及杂音",
+      "abdomen": "腹平软，上腹部轻压痛，无反跳痛，肝脾未触及，墨菲氏征阴性，移动性浊音阴性",
+      "extremities": "双下肢无水肿，活动自如",
+      "neurological": "生理反射存在，病理反射未引出"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "血常规",
+          "result": "WBC 6.5x10^9/L, Hb 140g/L, PLT 250x10^9/L",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "肝功能",
+          "result": "ALT 25U/L, AST 22U/L, Alb 42g/L",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "肾功能",
+          "result": "Cr 78umol/L, BUN 5.2mmol/L",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "幽门螺杆菌抗体",
+          "result": "阳性",
+          "date": "2026-03-18"
+        }
+      ],
+      "imaging": [
+        {
+          "name": "上腹部彩超",
+          "result": "肝胆胰脾未见明显异常",
+          "date": "2026-03-15"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "慢性浅表性胃炎",
+        "icd10": "K29.901",
+        "certainty": "临床诊断",
+        "evidence": "Hp阳性，典型症状"
+      },
+      "secondaryDiagnosis": []
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "阿莫西林胶囊",
+          "dose": "1.0g",
+          "frequency": "每日2次",
+          "route": "口服",
+          "duration": "14天"
+        },
+        {
+          "name": "克拉霉素片",
+          "dose": "0.5g",
+          "frequency": "每日2次",
+          "route": "口服",
+          "duration": "14天"
+        },
+        {
+          "name": "奥美拉唑肠溶胶囊",
+          "dose": "20mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "28天"
+        },
+        {
+          "name": "枸橼酸铋钾胶囊",
+          "dose": "0.3g",
+          "frequency": "每日2次",
+          "route": "口服",
+          "duration": "28天"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "幽门螺杆菌根除治疗",
+          "date": "2026-03-20",
+          "indication": " Hp阳性慢性胃炎",
+          "notes": "采用四联疗法"
+        }
+      ],
+      "lifestyleAdvice": [
+        "规律饮食，避免辛辣刺激食物",
+        "戒烟限酒",
+        "避免熬夜和过度劳累",
+        "复查计划：治疗后4周复诊"
+      ]
+    },
+    "course_of_illness": "本次就诊为初次门诊，病史可靠，体征与症状一致。",
+    "nursing_record": {
+      "assessment": {
+        "physical": "生命体征平稳，精神可",
+        "psychological": "焦虑情绪，担心胃病恶变",
+        "social": "家庭支持良好"
+      },
+      "measures": [
+        "健康教育：解释胃炎病因和治疗方案",
+        "用药指导：强调按时按量服药重要性",
+        "饮食指导：建议清淡易消化饮食"
+      ],
+      "evaluation": "患者理解治疗方案，配合治疗"
+    },
+    "medication_history": {
+      "currentMedications": [
+        {
+          "name": "复合维生素B",
+          "dose": "2片",
+          "frequency": "每日1次"
+        }
+      ],
+      "pastMedications": ["2010年阑尾炎手术后使用青霉素"]
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "已签署门诊诊疗知情同意书",
+      "specialProcedures": []
+    }
+  },
+  "meta": {
+    "recordType": "门诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "完整病历",
+    "version": "1.0"
+  }
+}

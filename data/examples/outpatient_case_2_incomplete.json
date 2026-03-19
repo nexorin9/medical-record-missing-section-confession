@@ -1,0 +1,131 @@
+{
+  "patientInfo": {
+    "id": "OUTP002",
+    "name": "张华",
+    "gender": "女",
+    "age": 28,
+    "birthday": "1998-02-20",
+    "occupation": "教师",
+    "contact": "158****9012"
+  },
+  "visitInfo": {
+    "visitId": "VOUT002",
+    "visitType": "门诊",
+    "visitDate": "2026-03-19",
+    "department": "骨科",
+    "doctor": "陈医生",
+    "visitNo": "20260319005"
+  },
+  "medicalRecord": {
+    "chief_complaint": "腰痛1个月，加重3天",
+    "present_illness": "腰痛加重3天。",
+    "past_history": {},
+    "family_history": {},
+    "personal_history": {},
+    "physical_examination": {
+      "vitalSigns": {},
+      "spine": "压痛"
+    },
+    "auxiliary_examination": {
+      "laboratory": [],
+      "imaging": []
+    },
+    "diagnosis": {},
+    "treatment_plan": {
+      "medications": []
+    },
+    "course_of_illness": "",
+    "nursing_record": {},
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "",
+      "specialProcedures": []
+    }
+  },
+  "missingSections": [
+    {
+      "field": "present_illness",
+      "missingFields": true,
+      "impact": "现病史极其简略，无法了解病情演变"
+    },
+    {
+      "field": "past_history",
+      "missingFields": true,
+      "impact": "既往史完全缺失"
+    },
+    {
+      "field": "family_history",
+      "missingFields": true,
+      "impact": "家族史完全缺失"
+    },
+    {
+      "field": "personal_history",
+      "missingFields": true,
+      "impact": "个人史完全缺失"
+    },
+    {
+      "field": "physical_examination",
+      "missingFields": true,
+      "impact": "体格检查极其不完整"
+    },
+    {
+      "field": "auxiliary_examination",
+      "missingFields": true,
+      "impact": "辅助检查记录缺失"
+    },
+    {
+      "field": "diagnosis",
+      "missingFields": true,
+      "impact": "诊断缺失或不规范"
+    },
+    {
+      "field": "treatment_plan",
+      "missingFields": true,
+      "impact": "治疗计划缺失"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "病程记录缺失"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": true,
+      "impact": "护理记录缺失"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications", "pastMedications"],
+      "impact": "用药史未记录"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": ["drugAllergies"],
+      "impact": "过敏史记录不完整"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": true,
+      "impact": "知情同意书缺失"
+    },
+    {
+      "field": "appendix",
+      "missingFields": true,
+      "impact": "附录信息缺失"
+    }
+  ],
+  "meta": {
+    "recordType": "门诊电子病历",
+    "recordDate": "2026-03-19",
+    "status": "严重缺项病历",
+    "version": "1.0"
+  }
+}

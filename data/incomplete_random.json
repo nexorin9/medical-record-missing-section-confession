@@ -1,0 +1,212 @@
+{
+  "patientInfo": {
+    "id": "PAT20260320001",
+    "name": "张伟",
+    "gender": "男",
+    "age": 45,
+    "birthday": "1981-05-12",
+    "occupation": "公司职员",
+    "contact": "138****1234"
+  },
+  "visitInfo": {
+    "visitId": "VIS20260320001",
+    "visitType": "门诊",
+    "visitDate": "2026-03-20",
+    "department": "心血管内科",
+    "doctor": "李医生"
+  },
+  "medicalRecord": {
+    "chief_complaint": "反复胸闷、气促3年，加重1周",
+    "present_illness": "患者3年前劳累后出现胸闷、气促，呈阵发性，每次持续约5-10分钟，休息后可缓解，无胸痛、晕厥。1周前上述症状加重，轻微活动即感不适，夜间偶有憋醒。自服硝酸甘油效果不佳。unnel",
+    "past_history": {
+      "pastIllness": [
+        "高血压病史5年",
+        "2型糖尿病病史3年"
+      ],
+      "surgeries": [],
+      "traumas": [],
+      "transfusions": "无",
+      "allergies": "青霉素过敏"
+    },
+    "family_history": {
+      "father": "高血压",
+      "mother": "2型糖尿病",
+      "siblings": "无类似疾病"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "血常规",
+          "result": "正常",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "血糖",
+          "result": "空腹血糖6.8 mmol/L",
+          "date": "2026-03-20"
+        },
+        {
+          "name": "血脂",
+          "result": "总胆固醇5.2 mmol/L，LDL 3.1 mmol/L",
+          "date": "2026-03-20"
+        }
+      ],
+      "imaging": [
+        {
+          "name": "心电图",
+          "result": "窦性心律，ST段压低0.05-0.1mV（V4-V6）",
+          "date": "2026-03-20",
+          "findings": "ST段压低提示心肌缺血"
+        },
+        {
+          "name": "心脏彩超",
+          "result": "LVEF 55%，左心室舒张功能减低",
+          "date": "2026-03-19"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "冠状动脉粥样硬化性心脏病",
+        "icd10": "I20.9",
+        "certainty": "临床诊断"
+      },
+      "secondaryDiagnosis": [
+        {
+          "name": "高血压病",
+          "icd10": "I10.9",
+          "certainty": "临床诊断"
+        },
+        {
+          "name": "2型糖尿病",
+          "icd10": "E11.9",
+          "certainty": "临床诊断"
+        }
+      ]
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "阿司匹林肠溶片",
+          "dose": "100mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "阿托伐他汀",
+          "dose": "20mg",
+          "frequency": "每晚1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "硝酸甘油",
+          "dose": "0.5mg",
+          "frequency": "舌下含服，必要时",
+          "route": "舌下含服",
+          "duration": "按需"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "冠脉造影检查",
+          "date": "2026-03-22",
+          "indication": "明确冠脉病变程度",
+          "notes": "准备行冠脉造影及必要时介入治疗"
+        }
+      ],
+      "lifestyleAdvice": [
+        "低盐低脂饮食",
+        "规律运动，每周至少150分钟中等强度有氧运动",
+        "戒烟限酒",
+        "监测血压和血糖"
+      ]
+    }
+  },
+  "missingSections": [
+    {
+      "field": "family_history",
+      "missingFields": [
+        "mother_condition"
+      ],
+      "impact": "未记录母亲糖尿病具体类型和控制情况，影响遗传风险评估"
+    },
+    {
+      "field": "present_illness",
+      "missingFields": [
+        "treatmentResponse"
+      ],
+      "impact": "未详细记录 nitroglycerin 的具体反应，影响心绞痛诊断"
+    },
+    {
+      "field": "past_history",
+      "missingFields": [
+        "pastSurgicalHistory",
+        "pastTraumaHistory"
+      ],
+      "impact": "遗漏手术和外伤史，影响全面健康评估"
+    },
+    {
+      "field": "personal_history",
+      "missingFields": [
+        "smoking",
+        "alcohol",
+        "diet",
+        "exercise"
+      ],
+      "impact": "缺乏生活方式信息，影响病因分析和-health 教育"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "缺少病程记录，无法追踪疾病演变"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": true,
+      "impact": "缺少护理评估和干预记录，影响整体护理质量评估"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": true,
+      "impact": "未记录其他用药，存在药物相互作用风险"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": [
+        "foodAllergies",
+        "environmentalAllergies"
+      ],
+      "impact": "仅记录药物过敏，遗漏其他过敏原"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": [
+        "angiographyConsent"
+      ],
+      "impact": "冠脉造影同意书未签署，存在医疗法律风险"
+    },
+    {
+      "field": "physical_examination",
+      "missingFields": true,
+      "impact": "physical_examination 字段未记录"
+    }
+  ],
+  "meta": {
+    "recordType": "门诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "缺项示例",
+    "intentionalMissing": [
+      "family_history.mother_condition",
+      "present_illness.treatmentResponse",
+      "personal_history.all",
+      "course_of_illness",
+      "nursing_record",
+      "medication_history",
+      "consent_forms.angiographyConsent",
+      "personal_history",
+      "physical_examination"
+    ]
+  }
+}

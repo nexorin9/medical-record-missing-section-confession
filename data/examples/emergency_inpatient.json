@@ -1,0 +1,174 @@
+{
+  "patientInfo": {
+    "id": "IP20260320002",
+    "name": "孙丽",
+    "gender": "女",
+    "age": 52,
+    "birthday": "1974-11-08",
+    "occupation": "自由职业",
+    "contact": "137****4321"
+  },
+  "visitInfo": {
+    "visitId": "VIS20260320004",
+    "visitType": "住院",
+    "visitDate": "2026-03-18",
+    "department": "神经内科",
+    "doctor": "陈医生",
+    "bedNumber": "神内08床",
+    "admissionDate": "2026-03-18",
+    "dischargeDate": ""
+  },
+  "medicalRecord": {
+    "chief_complaint": "右侧肢体无力3小时",
+    "present_illness": "患者3小时前无明显诱因出现右侧肢体无力，表现为右上肢不能抬起，右下肢行走拖曳，伴言语不清，无意识丧失、抽搐。家属未予处理，症状持续未缓解，遂来我院就诊。",
+    "past_history": {
+      "pastIllness": ["高血压病史5年"],
+      "surgeries": [],
+      "traumas": ["2010年因车祸致右股骨骨折，行内固定术"],
+      "transfusions": "无",
+      "allergies": ""
+    },
+    "family_history": {
+      "father": "高血压",
+      "mother": "脑卒中",
+      "siblings": "无"
+    },
+    "personal_history": {
+      "smoking": "吸烟15年，每日约5支",
+      "alcohol": "饮酒5年，偶尔",
+      "diet": "饮食偏咸",
+      "exercise": "运动较少"
+    },
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.6,
+        "pulse": 82,
+        "respiration": 16,
+        "bloodPressure": {
+          "systolic": 162,
+          "diastolic": 98
+        },
+        "spo2": 97
+      },
+      "generalStatus": "神清，言语含糊",
+      "chest": "双肺呼吸音清",
+      "heart": "心界不大，心率82次/分，律齐",
+      "abdomen": "腹平软",
+      "neurological": "神清，言语含糊，双侧瞳孔等大等圆，对光反射存在。右侧鼻唇沟变浅，伸舌右偏。右侧肢体肌力3级，左侧肌力5级。右侧巴宾斯基征阳性。"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "血常规",
+          "result": "WBC 9.8×10^9/L，N 78%",
+          "date": "2026-03-18"
+        },
+        {
+          "name": "凝血功能",
+          "result": "PT 12.5s，INR 1.0",
+          "date": "2026-03-18"
+        },
+        {
+          "name": "血糖",
+          "result": "6.8 mmol/L",
+          "date": "2026-03-18"
+        }
+      ],
+      "imaging": [
+        {
+          "name": "头颅CT",
+          "result": "左侧基底节区低密度灶，边界不清",
+          "date": "2026-03-18",
+          "findings": "考虑急性脑梗死"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "急性脑梗死",
+        "icd10": "I63.9",
+        "certainty": "临床诊断",
+        "location": "左侧大脑中动脉供血区"
+      },
+      "secondaryDiagnosis": [
+        {
+          "name": "高血压病",
+          "icd10": "I10.9",
+          "certainty": "临床诊断"
+        }
+      ]
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "阿司匹林",
+          "dose": "100mg",
+          "frequency": "每日1次",
+          "route": "口服",
+          "duration": "长期"
+        },
+        {
+          "name": "阿托伐他汀",
+          "dose": "40mg",
+          "frequency": "每晚1次",
+          "route": "口服",
+          "duration": "长期"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "溶栓治疗",
+          "date": "2026-03-18",
+          "indication": "急性脑梗死",
+          "notes": "符合溶栓指征"
+        },
+        {
+          "name": "康复训练",
+          "date": "2026-03-20",
+          "indication": "肢体功能障碍",
+          "notes": " début 物理治疗"
+        }
+      ],
+      "lifestyleAdvice": [
+        "低盐低脂饮食",
+        "戒烟限酒",
+        "规律服药",
+        "定期复诊"
+      ]
+    }
+  },
+  "missingSections": [
+    {
+      "field": "allergy_history",
+      "missingFields": ["drugAllergies", "foodAllergies", "environmentalAllergies"],
+      "impact": "未记录过敏史，存在用药安全风险"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications", "pastMedications"],
+      "impact": "未记录既往和 current 用药，影响药物相互作用评估"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": ["thrombolysisConsent", "nursingCarePlan"],
+      "impact": "关键医疗同意书缺失，存在法律风险"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": ["admissionNursingAssessment", "dailyNursingNotes"],
+      "impact": "护理记录不完整，影响整体医疗质量评估"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "缺少病程记录，无法追踪病情演变"
+    }
+  ],
+  "meta": {
+    "recordType": "住院电子病历",
+    "recordDate": "2026-03-20",
+    "status": "住院病历（急症）",
+    "lengthOfStay": 2,
+    "emergency": true
+  }
+}

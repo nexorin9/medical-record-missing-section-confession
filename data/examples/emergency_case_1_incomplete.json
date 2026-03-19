@@ -1,0 +1,119 @@
+{
+  "patientInfo": {
+    "id": "ER001",
+    "name": "陈明",
+    "gender": "男",
+    "age": 12,
+    "birthday": "2014-07-22",
+    "occupation": "学生",
+    "contact": "135****2345"
+  },
+  "visitInfo": {
+    "visitId": "VER001",
+    "visitType": "急诊",
+    "visitDate": "2026-03-20",
+    "department": "急诊科",
+    "doctor": "周医生"
+  },
+  "medicalRecord": {
+    "chief_complaint": "发热1天",
+    "present_illness": "发热1天。",
+    "past_history": {},
+    "family_history": {},
+    "personal_history": {},
+    "physical_examination": {},
+    "auxiliary_examination": {},
+    "diagnosis": {},
+    "treatment_plan": {
+      "medications": []
+    },
+    "course_of_illness": [],
+    "nursing_record": [],
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "",
+      "specialProcedures": []
+    }
+  },
+  "missingSections": [
+    {
+      "field": "present_illness",
+      "missingFields": true,
+      "impact": "现病史过于简略"
+    },
+    {
+      "field": "past_history",
+      "missingFields": true,
+      "impact": "既往史缺失"
+    },
+    {
+      "field": "family_history",
+      "missingFields": true,
+      "impact": "家族史缺失"
+    },
+    {
+      "field": "personal_history",
+      "missingFields": true,
+      "impact": "个人史缺失"
+    },
+    {
+      "field": "physical_examination",
+      "missingFields": true,
+      "impact": "体格检查缺失"
+    },
+    {
+      "field": "auxiliary_examination",
+      "missingFields": true,
+      "impact": "辅助检查缺失"
+    },
+    {
+      "field": "diagnosis",
+      "missingFields": true,
+      "impact": "诊断缺失"
+    },
+    {
+      "field": "treatment_plan",
+      "missingFields": true,
+      "impact": "治疗计划缺失"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "病程记录缺失"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": true,
+      "impact": "护理记录缺失"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications", "pastMedications"],
+      "impact": "用药史未记录"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": ["drugAllergies"],
+      "impact": "过敏史记录不完整"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": ["informedConsent"],
+      "impact": "知情同意书签署不规范"
+    }
+  ],
+  "meta": {
+    "recordType": "急诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "严重缺项病历",
+    "version": "1.0"
+  }
+}

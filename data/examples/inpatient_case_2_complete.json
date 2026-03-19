@@ -1,0 +1,206 @@
+{
+  "patientInfo": {
+    "id": "INP002",
+    "name": "刘芳",
+    "gender": "女",
+    "age": 42,
+    "birthday": "1984-06-18",
+    "occupation": "会计",
+    "contact": "136****7890"
+  },
+  "visitInfo": {
+    "visitId": "VINP002",
+    "visitType": "住院",
+    "admissionDate": "2026-03-18",
+    "dischargeDate": "2026-03-22",
+    "department": "普外科",
+    "doctor": "孙医生",
+    "nursingUnit": "普外三病房",
+    "bedNo": "普外18床"
+  },
+  "medicalRecord": {
+    "chief_complaint": "右上腹疼痛2天",
+    "present_illness": "患者2天前无明显诱因出现右上腹持续性胀痛，向右肩背部放射，伴恶心、呕吐2次，为胃内容物，无发热、黄疸。疼痛呈阵发性加重。",
+    "past_history": {
+      "pastIllness": ["胆囊结石病史3年"],
+      "surgeries": ["2019年巧克力囊肿剥离术"],
+      "traumas": "无",
+      "transfusions": "无",
+      "allergies": "无"
+    },
+    "family_history": {
+      "father": "高血压",
+      "mother": "胆囊结石",
+      "siblings": "无类似疾病"
+    },
+    "personal_history": {
+      "smoking": "无",
+      "alcohol": "无",
+      "diet": "喜油腻食物",
+      "exercise": "较少运动"
+    },
+    "admission_diagnosis": "急性胆囊炎",
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 38.2,
+        "pulse": 88,
+        "respiration": 18,
+        "bloodPressure": {
+          "systolic": 125,
+          "diastolic": 82
+        },
+        "spo2": 98
+      },
+      "generalStatus": "神清，痛苦病容，辗转反侧",
+      "chest": "双肺呼吸音清",
+      "heart": "心界不大，心率88次/分，律齐",
+      "abdomen": "腹膨隆，右上腹压痛、反跳痛、肌紧张，Murphy征阳性，肝脾未触及"
+    },
+    "auxiliary_examination": {
+      "admissionTests": [
+        {
+          "name": "血常规",
+          "result": "WBC 14.2x10^9/L, N% 88%",
+          "date": "2026-03-18"
+        },
+        {
+          "name": "肝功能",
+          "result": "ALT 45U/L, AST 38U/L, TBil 18.5umol/L",
+          "date": "2026-03-18"
+        },
+        {
+          "name": "腹部彩超",
+          "result": "胆囊增大，壁厚约0.5cm，内见多个强回声团，最大约1.2cm",
+          "date": "2026-03-18"
+        },
+        {
+          "name": "腹部CT",
+          "result": "胆囊炎性改变，胆囊结石，胆囊周围少量积液",
+          "date": "2026-03-18"
+        }
+      ]
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "急性胆囊炎伴胆囊结石",
+        "icd10": "K80.000",
+        "certainty": "成立",
+        "evidence": "典型症状、体征及影像学检查"
+      },
+      "secondaryDiagnosis": []
+    },
+    "treatment_plan": {
+      "admissionOrders": [
+        "禁食水",
+        "胃肠减压",
+        "静脉补液",
+        "抗感染治疗"
+      ],
+      "medications": [
+        {
+          "name": "头孢曲松钠",
+          "dose": "2.0g",
+          "frequency": "每日1次",
+          "route": "静脉滴注",
+          "duration": "3天"
+        },
+        {
+          "name": "甲硝唑注射液",
+          "dose": "0.5g",
+          "frequency": "每日2次",
+          "route": "静脉滴注",
+          "duration": "3天"
+        }
+      ],
+      "procedures": [
+        {
+          "name": "腹腔镜胆囊切除术",
+          "date": "2026-03-20",
+          "indication": "急性胆囊炎保守治疗无效",
+          "notes": "手术顺利"
+        }
+      ],
+      "lifestyleAdvice": [
+        "低脂饮食",
+        "避免暴饮暴食",
+        "定期体检"
+      ]
+    },
+    "course_of_illness": [
+      {
+        "date": "2026-03-18",
+        "content": "入院后禁食水，抗感染治疗，疼痛稍缓解。"
+      },
+      {
+        "date": "2026-03-19",
+        "content": "患者疼痛较前减轻，体温下降至37.5℃。准备手术。"
+      },
+      {
+        "date": "2026-03-20",
+        "content": "在全麻下行腹腔镜胆囊切除术，手术顺利。术后安返病房。"
+      },
+      {
+        "date": "2026-03-21",
+        "content": "患者恢复进食流质，无不适。"
+      },
+      {
+        "date": "2026-03-22",
+        "content": "今日出院，切口愈合良好。"
+      }
+    ],
+    "nursing_record": [
+      {
+        "date": "2026-03-18",
+        "content": "入院评估：痛苦病容，T38.2℃，右上腹压痛明显。嘱禁食水，建立静脉通路。"
+      },
+      {
+        "date": "2026-03-19",
+        "content": "患者诉疼痛减轻，T37.5℃。术前准备。"
+      },
+      {
+        "date": "2026-03-21",
+        "content": "术后饮食恢复，切口无红肿。"
+      }
+    ],
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": ["避孕药"]
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "已签署多种知情同意书",
+      "specialProcedures": [
+        {
+          "name": "腹腔镜胆囊切除术",
+          "consented": true,
+          "date": "2026-03-20"
+        },
+        {
+          "name": "静脉输液",
+          "consented": true,
+          "date": "2026-03-18"
+        }
+      ]
+    },
+    "discharge_summary": {
+      "admissionDiagnosis": "急性胆囊炎伴胆囊结石",
+      "dischargeDiagnosis": "急性胆囊炎伴胆囊结石",
+      "treatment": "抗感染治疗+腹腔镜胆囊切除术",
+      "dischargeCondition": "病情稳定，切口愈合良好",
+      "dischargeMedications": [
+        "布洛芬胶囊0.4g qd 疼痛时服用"
+      ],
+      "followUp": "1周后门诊拆线，1月后复诊"
+    }
+  },
+  "meta": {
+    "recordType": "住院电子病历",
+    "recordDate": "2026-03-22",
+    "status": "完整病历",
+    "version": "1.0"
+  }
+}

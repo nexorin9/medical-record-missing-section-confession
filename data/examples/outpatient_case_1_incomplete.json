@@ -1,0 +1,162 @@
+{
+  "patientInfo": {
+    "id": "OUTP001",
+    "name": "李明",
+    "gender": "男",
+    "age": 32,
+    "birthday": "1994-08-15",
+    "occupation": "软件工程师",
+    "contact": "139****5678"
+  },
+  "visitInfo": {
+    "visitId": "VOUT001",
+    "visitType": "门诊",
+    "visitDate": "2026-03-20",
+    "department": "消化内科",
+    "doctor": "王医生",
+    "visitNo": "20260320001"
+  },
+  "medicalRecord": {
+    "chief_complaint": "上腹部隐痛伴反酸3个月，加重1周",
+    "present_illness": "患者3个月前无明显诱因出现上腹部隐痛，伴反酸。1周前症状加重。",
+    "past_history": {
+      "pastIllness": [],
+      "surgeries": [],
+      "traumas": [],
+      "transfusions": "",
+      "allergies": ""
+    },
+    "family_history": {},
+    "personal_history": {},
+    "physical_examination": {
+      "vitalSigns": {
+        "temperature": 36.5,
+        "pulse": 72,
+        "respiration": 18,
+        "bloodPressure": {
+          "systolic": 120,
+          "diastolic": 80
+        },
+        "spo2": 98
+      },
+      "generalStatus": "神清",
+      "abdomen": "上腹部轻压痛"
+    },
+    "auxiliary_examination": {
+      "laboratory": [
+        {
+          "name": "血常规",
+          "result": "正常",
+          "date": "2026-03-20"
+        }
+      ],
+      "imaging": []
+    },
+    "diagnosis": {
+      "primaryDiagnosis": {
+        "name": "胃炎？",
+        "icd10": "",
+        "certainty": ""
+      }
+    },
+    "treatment_plan": {
+      "medications": [
+        {
+          "name": "奥美拉唑",
+          "dose": "",
+          "frequency": "",
+          "route": "",
+          "duration": ""
+        }
+      ]
+    },
+    "course_of_illness": "",
+    "nursing_record": {},
+    "medication_history": {
+      "currentMedications": [],
+      "pastMedications": []
+    },
+    "allergy_history": {
+      "drugAllergies": [],
+      "foodAllergies": [],
+      "environmentalAllergies": []
+    },
+    "consent_forms": {
+      "informedConsent": "",
+      "specialProcedures": []
+    }
+  },
+  "missingSections": [
+    {
+      "field": "present_illness",
+      "missingFields": ["duration", "symptomCharacteristics", "treatmentResponse", "nodrugResponse"],
+      "impact": "症状描述不完整，影响诊断准确性"
+    },
+    {
+      "field": "past_history",
+      "missingFields": ["pastIllness", "surgeries", "traumas"],
+      "impact": "遗漏既往疾病和手术史，影响全面评估"
+    },
+    {
+      "field": "family_history",
+      "missingFields": ["father", "mother", "siblings"],
+      "impact": "家族史缺失，影响遗传风险评估"
+    },
+    {
+      "field": "personal_history",
+      "missingFields": ["smoking", "alcohol", "diet", "exercise"],
+      "impact": "缺乏生活方式信息，影响病因分析"
+    },
+    {
+      "field": "physical_examination",
+      "missingFields": ["chest", "heart", "neck", "head", "extremities", "neurological"],
+      "impact": "体格检查不全面，遗漏重要阳性/阴性体征"
+    },
+    {
+      "field": "auxiliary_examination",
+      "missingFields": ["laboratory.items", "imaging.items"],
+      "impact": "辅助检查记录不完整"
+    },
+    {
+      "field": "diagnosis",
+      "missingFields": ["icd10", "certainty", "evidence"],
+      "impact": "诊断依据不充分，不符合医疗规范"
+    },
+    {
+      "field": "treatment_plan",
+      "missingFields": ["medications.dose", "medications.frequency", "medications.duration", "procedures", "lifestyleAdvice"],
+      "impact": "治疗计划不具体，影响治疗效果和患者依从性"
+    },
+    {
+      "field": "course_of_illness",
+      "missingFields": true,
+      "impact": "缺少病程记录，无法追踪疾病演变"
+    },
+    {
+      "field": "nursing_record",
+      "missingFields": ["assessment", "measures", "evaluation"],
+      "impact": "遗漏护理评估和干预记录"
+    },
+    {
+      "field": "medication_history",
+      "missingFields": ["currentMedications", "pastMedications"],
+      "impact": "未记录其他用药，存在药物相互作用风险"
+    },
+    {
+      "field": "allergy_history",
+      "missingFields": ["foodAllergies", "environmentalAllergies"],
+      "impact": "过敏史记录不完整"
+    },
+    {
+      "field": "consent_forms",
+      "missingFields": ["informedConsent"],
+      "impact": "知情同意书签署不规范"
+    }
+  ],
+  "meta": {
+    "recordType": "门诊电子病历",
+    "recordDate": "2026-03-20",
+    "status": "缺项病历",
+    "version": "1.0"
+  }
+}
